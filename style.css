@@ -1,0 +1,452 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(145deg,  #88f4eb, white);
+  color: #090d0c;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  position: relative;
+  background: rgba(14, 4, 148, 0.8) !important;
+  border-bottom: 1px solid rgba(239, 238, 235, 0.2);
+  box-shadow: 0 4px 15px rgba(231, 116, 116, 0.15);
+}
+
+.navbar-brand {
+  color:white;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+.navbar .custom-tabs {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  z-index: 10;
+  max-width: calc(100% - 200px);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.custom-tabs .nav-link {
+  color: black;
+  border-radius: 25px;
+  padding: 8px 22px;
+  font-weight: 600;
+  background: rgba(179, 222, 221, 0.3);
+  transition: all 0.3s ease;
+}
+
+.custom-tabs .nav-link:hover {
+  background: rgba(209, 160, 104, 0.5);
+  color: #a18b8b;
+}
+
+.custom-tabs .nav-link.active {
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  color: #d1ee18 !important;
+  box-shadow: 0 4px 15px rgba(195, 69, 69, 0.2);
+}
+
+
+/* Headings */
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  color: #0C3B2E;
+}
+
+
+/* Sections */
+.app-section {
+  background: rgba(152, 200, 159, 0.15);
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  animation: fadeIn 0.5s ease;
+  margin-bottom: 20px;
+}
+
+
+/* Buttons */
+.btn {
+  border-radius: 20px;
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  border: none;
+  color: #0C3B2E;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #BB8A52, #FFBA00);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+  background: #0C3B2E;
+  color: #fff;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background: #0C3B2E;
+}
+
+
+/* Inputs & Textareas */
+.form-control, .form-select, textarea {
+  background-color: rgba(1, 32, 6, 0.2) !important; 
+  color: #0C3B2E !important;
+  border: 2px solid #0C3B2E;
+}
+
+.form-control::placeholder {
+  color: #666 !important;
+}
+
+
+/* Flashcards */
+.flashcard-container {
+  perspective: 1000px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+.flashcard {
+  width: 320px;
+  height: 200px;
+  cursor: pointer;
+  margin: 0 auto;
+  perspective: 1000px; 
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s ease;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #FFBA00;
+}
+
+
+.flashcard-counter {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: rgba(255, 186, 0, 0.8);
+  color: #0C3B2E;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  z-index: 10;
+}
+.flashcard-front {
+  background: linear-gradient(135deg, #BB8A52, #0C3B2E);
+}
+
+.flashcard-back {
+  background: linear-gradient(135deg, #0C3B2E, #6D9773);
+  transform: rotateY(180deg);
+}
+
+
+
+/* Learn Books & Videos */
+.learn-card {
+  background: linear-gradient(135deg, #6D9773, #BB8A52);
+  color: #111d1a;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.learn-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.learn-card h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.learn-card p {
+  margin-bottom: 15px;
+}
+
+.learn-card .btn {
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.learn-card .btn:hover {
+  transform: translateY(-2px);
+}
+
+
+/* Hover Cards & File Inputs */
+.hover-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.custom-file-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.hover-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(255,186,0,0.4);
+}
+
+
+
+.custom-file-input input[type="file"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.custom-file-label {
+  flex: 1;
+  padding: 0.375rem 0.75rem;
+  border-radius: 3rem;
+  background-color: #FFBA00;
+  color: #0C3B2E;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.custom-file-label:hover {
+  background-color: #dee2e6;
+}
+/*  Notes List */
+#notesList li {
+  color: #0C3B2E;
+}
+/* Author Section */
+#view-author h2,
+#view-author h5,
+#view-author label {
+  color: #0C3B2E; 
+  font-weight: 600;
+}
+
+#view-author h5 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+#view-author .btn-outline-success {
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+#view-author .btn-outline-success:hover {
+  background: linear-gradient(135deg, #6D9773, #0C3B2E);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+#view-author .form-control,
+#view-author .form-select,
+#view-author textarea {
+  border: 1px solid rgba(187,138,82,0.5);
+  background-color: rgba(109, 151, 115, 0.2);
+  color: #0C3B2E;
+  margin-bottom: 1.5rem;
+}
+
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  body { font-size: 0.9rem; }
+  h2 { font-size: 1.3rem; text-align: center; }
+  .navbar .custom-tabs { position: static; transform: none; justify-content: center; flex-wrap: wrap; }
+  .custom-tabs .nav-link { padding: 6px 14px; font-size: 0.85rem; margin: 4px 2px; }
+  .navbar-brand { font-size: 1.1rem; }
+  .app-section { padding: 20px; }
+  .flashcard { max-width: 260px; font-size: 1rem; }
+}
+
+@media (min-width: 768px) and (max-width: 1200px) {
+  h2 { font-size: 1.5rem; }
+  .custom-tabs .nav-link { padding: 7px 18px; font-size: 1rem; }
+  .flashcard { max-width: 300px; font-size: 1.2rem; }
+}
+
+@media (min-width: 1201px) {
+  h2 { font-size: 1.8rem; }
+  .flashcard { max-width: 340px; font-size: 1.4rem; }
+}
+/*  file label look like btn-primary */
+.custom-file-label {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  color: #0C3B2E;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.custom-file-label:hover {
+  background: linear-gradient(135deg, #BB8A52, #FFBA00);
+  transform: translateY(-2px);
+}
+
+
+/* cantianer center*/
+#quizArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* quiz key*/
+.quiz-card {
+  background: rgba(109,151,115,0.15);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  color: #0C3B2E;
+  width: 100%;
+  animation: fadeIn 0.4s ease;
+}
+
+/* main qaiz */
+#section-quiz {
+  display: flex;
+  justify-content: center;    
+  align-items: flex-start;   
+  min-height: 100vh;          
+  padding-top: 30px;         
+}
+
+/* select keys */
+.choice-btn {
+  border: none;
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  color: #0C3B2E;
+  border-radius: 16px;
+  padding: 10px;
+  margin-top: 6px;
+  width: 100%;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.choice-btn:hover {
+  background: linear-gradient(135deg, #BB8A52, #FFBA00);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.choice-btn.btn-success {
+  background: linear-gradient(135deg, #6D9773, #0C3B2E);
+  color: #fff;
+}
+
+.choice-btn.btn-danger {
+  background: linear-gradient(135deg, #D9534F, #BB8A52);
+  color: #fff;
+}
+
+
+/* book upload */
+.custom-upload-btn {
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  border: 2px solid #0C3B2E;
+  color: #0C3B2E;
+  border-radius: 30px;
+  font-weight: 700;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.custom-upload-btn:hover {
+  background: linear-gradient(135deg, #BB8A52, #FFBA00);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/*  Custom Upload Button */
+.custom-upload-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #FFBA00, #BB8A52);
+  color: #0C3B2E;
+  border: 2px solid #0C3B2E;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.custom-upload-btn:hover {
+  background: linear-gradient(135deg, #BB8A52, #FFBA00);
+  color: #fff;
+  transform: translateY(-2px);
+}
+

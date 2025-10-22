@@ -1,0 +1,48 @@
+{
+  "id": "c_sample123",
+  "schema": "pocket-classroom/v1",
+  "meta": {
+    "title": "Basic JavaScript Concepts",
+    "subject": "Programming",
+    "level": "Beginner",
+    "description": "A mini capsule to learn fundamental JavaScript concepts."
+  },
+  "notes": [
+    "JavaScript is a scripting language for web development.",
+    "Variables can be declared using var, let, or const.",
+    "Functions are reusable blocks of code.",
+    "Arrays store multiple values in a single variable."
+  ],
+  "flashcards": [
+    {
+      "front": "What keyword declares a constant variable?",
+      "back": "const"
+    },
+    {
+      "front": "Which method converts an object to a JSON string?",
+      "back": "JSON.stringify()"
+    },
+    {
+      "front": "How do you declare a function in JS?",
+      "back": "function myFunction() { }"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which of these is a primitive data type in JavaScript?",
+      "choices": ["Array", "Object", "Number", "Function"],
+      "correct": 2
+    },
+    {
+      "question": "What is the output of `console.log(typeof [])`?",
+      "choices": ["array", "object", "list", "undefined"],
+      "correct": 1
+    },
+    {
+      "question": "Which keyword is used to define a block-scoped variable?",
+      "choices": ["var", "let", "const", "both let and const"],
+      "correct": 3
+    }
+  ],
+  "updatedAt": "2025-09-27T12:00:00Z"
+}
